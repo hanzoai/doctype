@@ -1,4 +1,4 @@
-module github.com/hanzoai/doctype
+module hanzo.ai/doctype
 
 go 1.26.8
 
