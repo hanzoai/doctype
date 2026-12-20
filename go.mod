@@ -1,6 +1,6 @@
 module hanzo.ai/doctype
 
-go 1.26.8
+go 1.27.1
 
 require golang.org/x/crypto v0.45.0
 
